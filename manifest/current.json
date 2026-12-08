@@ -1894,11 +1894,11 @@
       "name": "patch-2026-12-08.tar"
     },
     {
-      "asset_id": null,
-      "url": null,
+      "asset_id": 852610448,
+      "url": "https://api.github.com/repos/Gaubee/cdn-media.gaubee.com/releases/assets/852610448",
       "sha256": "65a45da93821baef6caf35f9725d1c4f99cd2bcfd94c783950e2a4da645c8ec7",
       "name": "patch-2026-12-09.tar"
     }
   ],
-  "updated_at": "2026-12-08T22:32:09.033Z"
+  "updated_at": "2026-12-08T22:38:11.625Z"
 }
