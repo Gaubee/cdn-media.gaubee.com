@@ -1,7 +1,7 @@
 {
-  "gen": 59,
-  "manifest_sha256": "d16346c49c2518439d3e48676ccdb2506ef3f834b6f82d95738753e98f9f70d6",
-  "manifest_path": "manifest/manifest-59.json",
+  "gen": 60,
+  "manifest_sha256": "fcbe166cfaba7831a05da7821a656bf2d3adf35af338acee49646558d99705c6",
+  "manifest_path": "manifest/manifest-60.json",
   "volumes": [
     {
       "asset_id": 615171231,
@@ -1910,7 +1910,37 @@
       "url": "https://api.github.com/repos/Gaubee/cdn-media.gaubee.com/releases/assets/857518297",
       "sha256": "03b1a39479cc3a48e44d5d09f568d798ff7b3242dbda70257a92a4aa537a8b98",
       "name": "patch-2026-12-10.tar"
+    },
+    {
+      "asset_id": 862647371,
+      "url": "https://api.github.com/repos/Gaubee/cdn-media.gaubee.com/releases/assets/862647371",
+      "sha256": "4ba0183c2cf9983a5ff567d7dd722d17fc7212055d1c944c0ab3c9b5afafd56d",
+      "name": "patch-2026-05-11.tar"
+    },
+    {
+      "asset_id": 862647760,
+      "url": "https://api.github.com/repos/Gaubee/cdn-media.gaubee.com/releases/assets/862647760",
+      "sha256": "4d93cc3ee53cdcfbb8489be45579b9b10189612c77b64f5fd1feec836a261ca2",
+      "name": "patch-2026-10-11-2.tar"
+    },
+    {
+      "asset_id": 862648109,
+      "url": "https://api.github.com/repos/Gaubee/cdn-media.gaubee.com/releases/assets/862648109",
+      "sha256": "164b537733478168326ffd3f4e93c1e96db83f0181b7cec1e7c9594e3f8ccce5",
+      "name": "patch-2026-12-11.tar"
+    },
+    {
+      "asset_id": 862648102,
+      "url": "https://api.github.com/repos/Gaubee/cdn-media.gaubee.com/releases/assets/862648102",
+      "sha256": "d2f52794f619d6f5b71485716a5500c7e78241f38e733584005ddbd5c2527cac",
+      "name": "patch-2026-12-11-2.tar"
+    },
+    {
+      "asset_id": 862648104,
+      "url": "https://api.github.com/repos/Gaubee/cdn-media.gaubee.com/releases/assets/862648104",
+      "sha256": "cc4dcc9c3871b39bf9d0d1ed173b13d4eb748889e114122b09551308ae33972d",
+      "name": "patch-2026-12-11-3.tar"
     }
   ],
-  "updated_at": "2026-12-09T22:20:32.694Z"
+  "updated_at": "2026-12-10T22:37:34.665Z"
 }
