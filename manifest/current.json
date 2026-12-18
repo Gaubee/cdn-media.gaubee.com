@@ -1,7 +1,7 @@
 {
-  "gen": 66,
-  "manifest_sha256": "f27add3a40cc2c571a490305a2f0932257370ea0fe3a284831f0b356a0f75b35",
-  "manifest_path": "manifest/manifest-66.json",
+  "gen": 67,
+  "manifest_sha256": "16116fd6f3a370edf6a445b1c647c95bde412d0a3c3a54c33a4c987aa6439de8",
+  "manifest_path": "manifest/manifest-67.json",
   "volumes": [
     {
       "asset_id": 615171231,
@@ -1988,7 +1988,13 @@
       "url": "https://api.github.com/repos/Gaubee/cdn-media.gaubee.com/releases/assets/898161074",
       "sha256": "a6402e6c767f1a25f7deb342d4041659be5252712137e928057731f4d5834c8f",
       "name": "patch-2026-12-18.tar"
+    },
+    {
+      "asset_id": 903344117,
+      "url": "https://api.github.com/repos/Gaubee/cdn-media.gaubee.com/releases/assets/903344117",
+      "sha256": "a21c5a3adb822b7641e6468ba7fc9db6d660365699471df2666c9278ba2a1e98",
+      "name": "patch-2026-12-19.tar"
     }
   ],
-  "updated_at": "2026-12-17T22:32:53.281Z"
+  "updated_at": "2026-12-18T22:37:17.218Z"
 }
